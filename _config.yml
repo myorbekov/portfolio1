@@ -1,0 +1,14 @@
+# GitHub Pages configuration
+# Этот файл может не понадобиться, так как у нас есть .nojekyll
+# Но на всякий случай оставляем минимальную конфигурацию
+
+# Базовые настройки
+title: Portfolio
+description: Full-Stack Web Developer Portfolio
+baseurl: "" # Оставляем пустым для корневой папки
+url: "" # Будет автоматически определен GitHub Pages
+
+# Отключаем обработку некоторых папок
+exclude:
+  - README_CUSTOMIZATION.md
+  - forms/Readme.txt
